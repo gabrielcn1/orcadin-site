@@ -36,7 +36,7 @@ p{margin:0}
 
 /* botões */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:16px;font-weight:700;font-size:18px;transition:transform .15s}
-.btn:active{transform:translateY(1px)}
+.btn:active{transform:translateY(1px)}.btn,.try{transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .18s,background-color .18s,border-color .18s}@media (hover:hover){.btn:hover,.try:hover{transform:translateY(-2px) scale(1.04)}.btn-main:hover{box-shadow:0 8px 18px rgba(110,168,255,.35),0 4px 0 #3E6FC2}.btn-ghost:hover,.try:hover{border-color:rgba(255,255,255,.8);background:rgba(255,255,255,.06)}.btn-line:hover{background:rgba(11,31,77,.05)}}.btn:active,.try:active{transform:scale(.98)}.btn:focus-visible,.try:focus-visible{outline:3px solid #9CC3FF;outline-offset:3px}@media (prefers-reduced-motion:reduce){.btn,.try{transition:none}.btn:hover,.try:hover,.btn:active,.try:active{transform:none}}
 .btn-main{background:var(--action);color:#fff;box-shadow:0 4px 0 #143F8A}
 /* Em fundo marinho (topo, preço, chamada final): azul claro da mesma família com texto marinho (6,61:1) */
 .hero .btn-main,.price .btn-main,.final .btn-main{background:var(--action-dark);color:var(--navy);box-shadow:0 4px 0 #3E6FC2}
